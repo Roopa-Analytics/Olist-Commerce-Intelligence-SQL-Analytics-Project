@@ -100,4 +100,4 @@ olist-commerce-intelligence/
 
 ## Author
 
-**YOUR NAME** | BCA (Data Analytics) | [LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+**Roopashree P** | BCA (Data Analytics) | [LinkedIn](https://www.linkedin.com/in/roopa06/) | [GitHub](https://github.com/Roopa-Analytics)
