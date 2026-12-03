@@ -1,0 +1,12 @@
+# Raw data (download from Kaggle instead)
+data/*.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Database dumps
+*.dump
+*.sql.bak
